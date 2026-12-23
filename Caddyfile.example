@@ -1,0 +1,8 @@
+# Caddy gets and renews the HTTPS certificates by itself.
+one.example.com {
+	reverse_proxy 127.0.0.1:3000
+}
+
+two.example.com {
+	reverse_proxy 127.0.0.1:3001
+}
